@@ -1,0 +1,24 @@
+{
+  "required": true,
+  "priority": 1200,
+  "package": "dev.nanomango.zhcn.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "AddonInitMixin",
+    "CategoryAccessor",
+    "CommandMixin",
+    "DefaultSettingsWidgetFactoryMixin",
+    "ModuleAccessor",
+    "ModuleMixin",
+    "ReminderMixin",
+    "SettingAccessor",
+    "SettingGroupAccessor",
+    "SpawnOverlayMixin",
+    "WDropdownMixin",
+    "WMeteorDropdownMixin",
+    "WMeteorDropdownValueMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "nanofuture-zh-cn",
+  "version": "0.1.0-zh.1+26.3",
+  "name": "NanoFutureAddon 汉化",
+  "description": "NanoFutureAddon 汉化：nanofutureaddon 0.1.0+26.3 的独立简体中文显示补丁，不修改原模组 JAR。",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.nanomango.zhcn.ZhEntrypoint"
+    ]
+  },
+  "mixins": [
+    "nanofuture-zh-cn.mixins.json"
+  ],
+  "depends": {
+    "java": ">=25",
+    "minecraft": "~26.3",
+    "fabricloader": ">=0.19.5",
+    "nanofutureaddon": "0.1.0+26.3",
+    "meteor-client": "26.3-60"
+  }
+}

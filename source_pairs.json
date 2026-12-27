@@ -1,0 +1,504 @@
+[
+  {
+    "class": "AIAssistant",
+    "file": "dev/nanomango/modules/AIAssistant.java",
+    "name": "ai-assistant",
+    "description": "Chat with an AI provider using .ai. The model can inspect the world and drive Baritone. Context clears when you leave or join a world.",
+    "aliases": [],
+    "settings": [
+      {
+        "name": "provider",
+        "description": "Which provider to use."
+      },
+      {
+        "name": "use-tools",
+        "description": "Lets the model call tools. Turn off for plain chat."
+      },
+      {
+        "name": "openai-key",
+        "description": "OpenAI API key."
+      },
+      {
+        "name": "openai-model",
+        "description": "Any OpenAI model ID. Examples: gpt-6.2-sol, gpt-6.2-astra."
+      },
+      {
+        "name": "anthropic-key",
+        "description": "Anthropic API key."
+      },
+      {
+        "name": "anthropic-model",
+        "description": "Any Anthropic model ID. Examples: claude-sonnet-5-5, claude-opus-5-5, claude-fable-5-2."
+      },
+      {
+        "name": "gemini-key",
+        "description": "Google AI Studio API key."
+      },
+      {
+        "name": "gemini-model",
+        "description": "Any Gemini model ID. Examples: gemini-4-hydrogen, gemini-4-argon, gemini-4-carbon."
+      },
+      {
+        "name": "custom-url",
+        "description": "Base URL or full chat completions URL. Example: https://api.openai.com/v1"
+      },
+      {
+        "name": "custom-key",
+        "description": "Bearer token for the custom endpoint."
+      },
+      {
+        "name": "custom-model",
+        "description": "Any model ID the custom endpoint accepts."
+      },
+      {
+        "name": "max-tokens",
+        "description": "Maximum response length. The provider must support it."
+      },
+      {
+        "name": "temperature",
+        "description": "Response randomness."
+      },
+      {
+        "name": "history-limit",
+        "description": "Messages kept in context."
+      },
+      {
+        "name": "baritone",
+        "description": "Lets the model start and stop Baritone jobs."
+      },
+      {
+        "name": "tool-rounds",
+        "description": "Tool rounds before the model must answer."
+      },
+      {
+        "name": "tool-log",
+        "description": "Shows each tool call in chat."
+      },
+      {
+        "name": "allow-actions",
+        "description": "Lets the model use items, place or mine blocks, drop items and send chat."
+      }
+    ],
+    "groups": [
+      "Provider",
+      "Prompt",
+      "Tools"
+    ]
+  },
+  {
+    "class": "AutoChunkMiner",
+    "file": "dev/nanomango/modules/AutoChunkMiner.java",
+    "name": "auto-chunk-miner",
+    "description": "Mines a chunk from above your head down to a target Y. Fills fluids and pauses before your tool breaks.",
+    "aliases": [],
+    "settings": [
+      {
+        "name": "mode",
+        "description": "Baritone lets it walk and mine on its own. Reach only mines blocks in range."
+      },
+      {
+        "name": "target-y",
+        "description": "Y level to mine down to."
+      },
+      {
+        "name": "start-offset",
+        "description": "Layers above the block you stand on to start from."
+      },
+      {
+        "name": "area",
+        "description": "Mine a full chunk or a radius around you."
+      },
+      {
+        "name": "radius",
+        "description": "Radius used by the Radius area."
+      },
+      {
+        "name": "order",
+        "description": "Block order inside a layer."
+      },
+      {
+        "name": "mine-mode",
+        "description": "Legit drives vanilla mining. Instant sends the break packets itself."
+      },
+      {
+        "name": "use-infinite-reach",
+        "description": "Uses InfiniteReach to break blocks up to its max distance."
+      },
+      {
+        "name": "slice-height",
+        "description": "Layers cleared per Baritone job."
+      },
+      {
+        "name": "delay",
+        "description": "Ticks to wait between blocks."
+      },
+      {
+        "name": "break-under",
+        "description": "Breaks the block under you to drop to the next layer."
+      },
+      {
+        "name": "swing",
+        "description": "Swings your hand while mining with Legit mode."
+      },
+      {
+        "name": "pause-low-durability",
+        "description": "Pauses mining when your held tool is about to break."
+      },
+      {
+        "name": "min-durability",
+        "description": "Remaining durability at which mining pauses."
+      },
+      {
+        "name": "stop-when-done",
+        "description": "Disables the module when the target Y is reached."
+      },
+      {
+        "name": "skip-fluids",
+        "description": "Skips waterlogged and fluid blocks."
+      },
+      {
+        "name": "fill-fluids",
+        "description": "Fills water and lava next to the layer before mining it."
+      },
+      {
+        "name": "fill-blocks",
+        "description": "Blocks used to fill fluids. Must be in your hotbar or offhand."
+      },
+      {
+        "name": "fill-per-tick",
+        "description": "Fluid blocks to fill per tick."
+      },
+      {
+        "name": "skip-block-entities",
+        "description": "Skips chests, spawners, signs, and other blocks with data."
+      },
+      {
+        "name": "blacklist",
+        "description": "Blocks to never mine."
+      },
+      {
+        "name": "render",
+        "description": "Renders the current layer."
+      }
+    ],
+    "groups": [
+      "Filter",
+      "Render"
+    ]
+  },
+  {
+    "class": "AutoTerraform",
+    "file": "dev/nanomango/modules/AutoTerraform.java",
+    "name": "auto-terraform",
+    "description": "Clears, fills, or levels the blocks around you to a target layer.",
+    "aliases": [],
+    "settings": [
+      {
+        "name": "mode",
+        "description": "Flatten breaks and fills, Clear only breaks, Fill only places."
+      },
+      {
+        "name": "offset",
+        "description": "Target layer relative to the block you stand on."
+      },
+      {
+        "name": "radius",
+        "description": "Horizontal radius around you."
+      },
+      {
+        "name": "height",
+        "description": "Layers above the target to clear."
+      },
+      {
+        "name": "mine-mode",
+        "description": "Instant stops at 0.75 progress. Legit drives vanilla mining."
+      },
+      {
+        "name": "delay",
+        "description": "Ticks to wait after a block is finished."
+      },
+      {
+        "name": "place-per-tick",
+        "description": "Blocks to place per tick."
+      },
+      {
+        "name": "use-infinite-reach",
+        "description": "Uses InfiniteReach to break and place blocks up to its max distance."
+      },
+      {
+        "name": "place-blocks",
+        "description": "Blocks used to fill holes, in order of preference. Must be in your hotbar or offhand."
+      },
+      {
+        "name": "skip-block-entities",
+        "description": "Does not break chests, spawners, signs, and other blocks with data."
+      },
+      {
+        "name": "swing",
+        "description": "Swings your hand while breaking."
+      }
+    ],
+    "groups": []
+  },
+  {
+    "class": "AutoTorch",
+    "file": "dev/nanomango/modules/AutoTorch.java",
+    "name": "auto-torch",
+    "description": "Places torches on dark spawnable blocks around you.",
+    "aliases": [],
+    "settings": [
+      {
+        "name": "radius",
+        "description": "Horizontal radius to spawn proof around you."
+      },
+      {
+        "name": "vertical",
+        "description": "Blocks above and below you to scan."
+      },
+      {
+        "name": "min-light",
+        "description": "Torches are placed where light is at or below this level. 7 is safe on old versions."
+      },
+      {
+        "name": "per-tick",
+        "description": "Torches to place per attempt."
+      },
+      {
+        "name": "delay",
+        "description": "Ticks between placement attempts."
+      },
+      {
+        "name": "use-infinite-reach",
+        "description": "Places torches beyond normal reach when InfiniteReach is active."
+      },
+      {
+        "name": "rotate",
+        "description": "Rotates towards each torch placement."
+      },
+      {
+        "name": "render",
+        "description": "Renders spawnable blocks while running."
+      }
+    ],
+    "groups": []
+  },
+  {
+    "class": "FastThrow",
+    "file": "dev/nanomango/modules/FastThrow.java",
+    "name": "fast-throw",
+    "description": "Sends a small X velocity before you release a bow or throw an item.",
+    "aliases": [],
+    "settings": [
+      {
+        "name": "x-velocity",
+        "description": "X offset sent before a bow release or throw."
+      },
+      {
+        "name": "bow-interval",
+        "description": "Ticks between bow bursts."
+      }
+    ],
+    "groups": []
+  },
+  {
+    "class": "GhostBlocks",
+    "file": "dev/nanomango/modules/GhostBlocks.java",
+    "name": "ghost-blocks",
+    "description": "Places client-side ghost blocks that stay until broken in one hit.",
+    "aliases": [],
+    "settings": [
+      {
+        "name": "block",
+        "description": "The block to place as a ghost."
+      },
+      {
+        "name": "place-mode",
+        "description": "When right click places a ghost block."
+      },
+      {
+        "name": "delay",
+        "description": "Ticks to wait between placements."
+      },
+      {
+        "name": "swing",
+        "description": "Swings your hand when placing or breaking."
+      }
+    ],
+    "groups": []
+  },
+  {
+    "class": "InfiniteReach",
+    "file": "dev/nanomango/modules/InfiniteReach.java",
+    "name": "infinite-reach",
+    "description": "Teleports to distant blocks to break, use, or open containers, then teleports back.",
+    "aliases": [],
+    "settings": [
+      {
+        "name": "max-distance",
+        "description": "Maximum reach in blocks."
+      },
+      {
+        "name": "packets",
+        "description": "Status packets sent before the teleport. Vanilla allows 22 blocks with four."
+      },
+      {
+        "name": "cooldown",
+        "description": "Ticks between actions."
+      },
+      {
+        "name": "swing",
+        "description": "Swing your hand after acting."
+      },
+      {
+        "name": "use-blocks",
+        "description": "Also use blocks on right click."
+      },
+      {
+        "name": "containers",
+        "description": "Opens chests and other containers from up to max-distance."
+      }
+    ],
+    "groups": []
+  },
+  {
+    "class": "InstantBreak",
+    "file": "dev/nanomango/modules/InstantBreak.java",
+    "name": "instant-break",
+    "description": "Starts the break with a packet, then repeatedly STOPs once the server considers it finished.",
+    "aliases": [],
+    "settings": [
+      {
+        "name": "fists",
+        "description": "Packet-spams the target like Wurst SuperInstaMine. Works with an empty hand."
+      }
+    ],
+    "groups": []
+  },
+  {
+    "class": "KeepBreakProgress",
+    "file": "dev/nanomango/modules/KeepBreakProgress.java",
+    "name": "keep-break-progress",
+    "description": "Keeps the break progress after you stop mining.",
+    "aliases": [],
+    "settings": [],
+    "groups": []
+  },
+  {
+    "class": "Phase",
+    "file": "dev/nanomango/modules/Phase.java",
+    "name": "phase",
+    "description": "Teleports through walls while your hitbox is inside a block (e.g. sand on your head). Abuses the vanilla movement packet limit.",
+    "aliases": [
+      "noclip"
+    ],
+    "settings": [],
+    "groups": []
+  },
+  {
+    "class": "Reminder",
+    "file": "dev/nanomango/modules/Reminder.java",
+    "name": "reminder",
+    "description": "Shows a toast with your text at a set interval.",
+    "aliases": [],
+    "settings": [
+      {
+        "name": "interval",
+        "description": "How often to remind you."
+      },
+      {
+        "name": "unit",
+        "description": "Minutes, hours, or days."
+      },
+      {
+        "name": "message",
+        "description": "Text shown in the toast."
+      }
+    ],
+    "groups": []
+  },
+  {
+    "class": "SpawnOverlay",
+    "file": "dev/nanomango/modules/SpawnOverlay.java",
+    "name": "spawn-overlay",
+    "description": "Renders blocks where hostile mobs can spawn.",
+    "aliases": [],
+    "settings": [
+      {
+        "name": "radius",
+        "description": "Horizontal radius to scan."
+      },
+      {
+        "name": "vertical",
+        "description": "Blocks above and below you to scan."
+      },
+      {
+        "name": "min-light",
+        "description": "Show blocks at or below this light level."
+      }
+    ],
+    "groups": []
+  },
+  {
+    "class": "TimeShift",
+    "file": "dev/nanomango/modules/TimeShift.java",
+    "name": "time-shift",
+    "description": "Sends movement packet bursts to speed up regen and effects on 1.8 servers. Client 1.17+ is supported.",
+    "aliases": [
+      "zoot",
+      "regen"
+    ],
+    "settings": [
+      {
+        "name": "enabled",
+        "description": "Accelerate health regeneration below the trigger health."
+      },
+      {
+        "name": "health",
+        "description": "Health below which packets are sent."
+      },
+      {
+        "name": "increment",
+        "description": "Multiplier applied to the missing health."
+      },
+      {
+        "name": "bad-effects",
+        "description": "Shorten harmful status effects."
+      },
+      {
+        "name": "fire",
+        "description": "Shorten fire ticks."
+      },
+      {
+        "name": "maximum-speed",
+        "description": "Packet cap for bad-effects."
+      },
+      {
+        "name": "timer",
+        "description": "Client timer multiplier while packets are being sent."
+      },
+      {
+        "name": "packet-type",
+        "description": "Movement packet to spam."
+      },
+      {
+        "name": "pause-in-air",
+        "description": "Stop while airborne."
+      },
+      {
+        "name": "pause-when-moving",
+        "description": "Stop while using movement keys."
+      },
+      {
+        "name": "pause-during-regeneration",
+        "description": "Stop while the Regeneration effect is active."
+      },
+      {
+        "name": "pause-when-hungry",
+        "description": "Stop unless the hunger bar is full."
+      }
+    ],
+    "groups": [
+      "Health"
+    ]
+  }
+]

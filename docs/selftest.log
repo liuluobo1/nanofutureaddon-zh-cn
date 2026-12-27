@@ -1,0 +1,56 @@
+CHECK OK: Nano 模块名 = 自动挖空区块
+CHECK OK: Nano 模块简介 = 从头顶上方开始，逐层向下挖掘区块至目标 Y。会填平流体，并在工具即将损坏前暂停。
+CHECK OK: Nano 设置名 = 目标 Y 坐标
+CHECK OK: Nano 设置说明 = 向下挖掘到的目标 Y 高度。
+CHECK OK: Nano 设置键未变 = target-y
+CHECK OK: Nano 中文 HUD = 3 个刷怪点
+CHECK OK: Nano 命令说明 = 向 AI 助手发送消息。
+CHECK OK: Nano 命令提示 = 用法：.ai <消息>
+CHECK OK: Nano 枚举显示 = 蛇形顺序
+CHECK OK: AI 助手模块名 = AI 助手
+CHECK OK: AI 助手设置名 = 服务提供方
+CHECK OK: AI 助手设置说明 = 选择要使用的 AI 服务提供方。
+CHECK OK: MeteorX 模块名 = 杀戮光环+
+CHECK OK: MeteorX 模块简介 = 受 Meteor 与 LiquidBounce 风格启发的改进型杀戮光环。
+CHECK OK: MeteorX 设置名 = 隔墙范围
+CHECK OK: MeteorX 设置说明 = 隔墙攻击的距离。
+CHECK OK: MeteorX 设置键未变 = walls-range
+CHECK OK: MeteorX 加速模块名 = 加速+
+CHECK OK: MeteorX 加速设置名 = 仅地面加速
+CHECK OK: MeteorX 加速设置说明 = 仅在地面时加速。
+CHECK OK: MeteorX 占位模块说明 = 受 Meteor、LiquidBounce 与 DoomsDay 启发的 瞄准辅助模块（当前 26.3 版本仅为占位模块，尚未实现功能）。
+CHECK OK: Orbiter 模块名 = 自动合成增强
+CHECK OK: Orbiter 模块简介 = 以最快速度自动合成物品。
+CHECK OK: Orbiter 设置名 = 使用物品栏合成
+CHECK OK: Orbiter 设置说明 = 使用 2×2 物品栏合成格，而不是工作台。
+CHECK OK: Orbiter 分类名 = Orbiter 生存
+CHECK OK: Orbiter HUD 精确匹配 = 空闲
+CHECK OK: Orbiter HUD 正则匹配 = 弹跳次数：4
+CHECK OK: Orbiter HUD 带单位 = 4 张床
+CHECK OK: TrouserStreak 模块名 = 已激活刷怪笼探测
+CHECK OK: TrouserStreak 设置名 = 试炼刷怪笼探测器
+OPEN AUTO CHUNK MINER
+SCREENSHOT START: 01-nanofuture-auto-chunk-miner
+SCREENSHOT SAVED: 01-nanofuture-auto-chunk-miner.png 1280x720
+OPEN SETTINGS: ai-assistant => AI 助手
+SCREENSHOT START: 02-nanofuture-ai-assistant
+SCREENSHOT SAVED: 02-nanofuture-ai-assistant.png 1280x720
+OPEN SETTINGS: kill-aura-plus => 杀戮光环+
+SCREENSHOT START: 03-meteorx-kill-aura-plus
+SCREENSHOT SAVED: 03-meteorx-kill-aura-plus.png 1280x720
+OPEN SETTINGS: speed-plus => 加速+
+SCREENSHOT START: 04-meteorx-speed-plus
+SCREENSHOT SAVED: 04-meteorx-speed-plus.png 1280x720
+OPEN BARITONE
+SCREENSHOT START: 05-baritone
+SCREENSHOT SAVED: 05-baritone.png 1280x720
+OPEN SETTINGS: auto-craft-plus => 自动合成增强
+SCREENSHOT START: 06-orbiter-auto-craft-plus
+SCREENSHOT SAVED: 06-orbiter-auto-craft-plus.png 1280x720
+OPEN SETTINGS: ActivatedSpawnerDetector => 已激活刷怪笼探测
+SCREENSHOT START: 07-trouserstreak-activated-spawner-detector
+SCREENSHOT SAVED: 07-trouserstreak-activated-spawner-detector.png 1280x720
+OPEN MODULES SCREEN
+SCREENSHOT START: 08-modules-screen
+SCREENSHOT SAVED: 08-modules-screen.png 1280x720
+SELFTEST DONE

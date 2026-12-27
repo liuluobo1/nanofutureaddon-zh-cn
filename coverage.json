@@ -1,0 +1,22 @@
+{
+  "moduleTitles": 13,
+  "moduleDescriptions": 13,
+  "settingTitleIds": 73,
+  "settingTitleOccurrences": 90,
+  "settingDescriptionOccurrences": 90,
+  "settingDescriptionTexts": 89,
+  "groupNames": [
+    "Filter",
+    "General",
+    "Health",
+    "Prompt",
+    "Provider",
+    "Render",
+    "Tools"
+  ],
+  "categoryNames": {},
+  "enumLabelCount": 24,
+  "messageTemplates": 21,
+  "commandDescriptions": 3,
+  "mixinClasses": 13
+}
